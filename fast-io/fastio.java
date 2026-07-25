@@ -1,7 +1,7 @@
-import java.util.*;
 import java.io.*;
+import java.util.*;
 
-class Main {
+class fastio {
     public static void main(String[] args) throws IOException {
         // FAST IO TEMPLATE
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
